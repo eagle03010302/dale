@@ -49,6 +49,7 @@ function room(canvas, name, focus, frame) {
     wake,
     // 畫面座標換成照片上的 0 到 1
     toPhoto(x, y) { const r = canvas.getBoundingClientRect(); return [((x - r.left) * dpr - fit.x) / fit.w, ((y - r.top) * dpr - fit.y) / fit.h]; },
+    toScreen: (x, y) => [(fit.x + x * fit.w) / dpr, (fit.y + y * fit.h) / dpr],
     px: v => v * dpr / fit.w,
   };
 }
@@ -74,6 +75,6 @@ const loudness = () => { const l = current && !audio.paused && levels[current]; 
 for (const box of document.querySelectorAll('.lit')) {
   const c = document.createElement('canvas'); c.setAttribute('aria-hidden', 'true'); box.append(c);
   let v = 0;
-  const view = room(c, box.dataset.name, () => [.5, .35], (dt, t) => { v = ember(v, still ? 0 : loudness(), dt); return { moving: !still, lights: [{ ...at(dt, t), r: (narrow() ? .72 : .5) + v * .22, k: .92 + v * .08 }] }; });
+  const view = room(c, box.dataset.name, () => [narrow() ? +box.dataset.fx : .5, .35], (dt, t) => { v = ember(v, still ? 0 : loudness(), dt); return { moving: !still, lights: [{ ...at(dt, t), r: (narrow() ? .72 : .5) + v * .22, k: .92 + v * .08 }] }; });
   const at = lamp(box, () => view, () => ({ x: +box.dataset.x, y: +box.dataset.y }), .1);
 }
