@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#06090b">
 <title>dale 音樂製作</title>
 <meta name="claude:search" content="音樂製作人 dale 的作品網站，列出編曲、錄音、混音、母帶與配樂作品，可試聽片段。封面的 dale 四個字母投影在牆上，可用滑鼠或鍵盤演奏；往下捲會看到一首歌從鋼琴長成完整編曲，也能拖曳樂器自己混音。黑底藍光。Interactive music producer portfolio with a playable wordmark and a stem mixer.">
 <meta name="description" content="音樂製作人 dale。編曲、錄音、混音、母帶製作、影像配樂與現場演出。">
@@ -17,12 +18,12 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500&display=swap">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
 <header id="top">
   <canvas id="light" aria-hidden="true"></canvas>
-  <nav aria-label="主選單"><a href="#top" class="home" aria-label="回到封面">dale</a><a href="#work">作品</a><a href="#make">製作</a><a href="#services">服務</a><a href="#about">關於</a><a href="#contact">聯絡</a></nav>
+  <nav aria-label="主選單"><a href="#top" class="home" aria-label="回到封面"><svg viewBox="0 0 213 126" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="9"><circle cx="34" cy="92" r="27"/><path d="M61 6V122M128 62V122M147 6V122"/><circle cx="101" cy="92" r="27"/><path d="M157 92H209A26 27 0 1 0 201 111"/></g></svg></a><a href="#work">作品</a><a href="#make">製作</a><a href="#services">服務</a><a href="#about">關於</a><a href="#contact">聯絡</a></nav>
   <h1 class="vh">dale 音樂製作</h1>
   <div id="pads" role="group" aria-label="字母演奏，每個字母是一組樂器">
     <svg viewBox="0 0 213 126" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="7.5"><circle cx="34" cy="92" r="27"/><path d="M61 6V122M128 62V122M147 6V122"/><circle cx="101" cy="92" r="27"/><path d="M157 92H209A26 27 0 1 0 201 111"/></g></svg>
@@ -39,7 +40,7 @@
 <section id="work">
   <h2>作品</h2>
 
-  <article style="--hot:#e58a72">
+  <article style="--hot:#e58a72;--glow:url(img/pihu-glow.webp)">
     <img class="art" src="img/pihu-ep.jpg" width="960" height="960" alt="《Hangan mu o Pihu》封面">
     <div>
       <h3>Hangan mu o Pihu</h3>
@@ -56,10 +57,10 @@
     </div>
   </article>
 
-  <article class="flip" style="--hot:#dfe5ea">
+  <article class="flip" style="--hot:#dfe5ea;--glow:url(img/mory-glow.webp)">
     <img class="art" src="img/mory-dream.jpg" width="1000" height="1000" loading="lazy" alt="《我們好像做了一場很長的夢》封面">
     <div>
-      <h3>我們好像做了一場很長的夢</h3>
+      <h3>我們好像<wbr>做了一場很長的夢</h3>
       <p class="who">MORY SQUAD　EP 與單曲　2025</p>
       <p>2022 年創立的嘻哈廠牌。擔任製作人與錄音師。</p>
       <div class="list">
@@ -75,14 +76,14 @@
 
   <article class="score" style="--hot:#f47a5a">
     <div class="three">
-      <button data-play="score-2" aria-label="播放短動畫配樂，第二支"><img src="img/score-2.jpg" width="720" height="720" loading="lazy" alt="頭上頂著橘紅色花的女孩"></button>
-      <button data-play="score-3" aria-label="播放短動畫配樂，第三支"><img src="img/score-3.jpg" width="720" height="720" loading="lazy" alt="女孩的側臉"></button>
-      <button data-play="score-4" aria-label="播放短動畫配樂，第四支"><img src="img/score-4.jpg" width="720" height="720" loading="lazy" alt="女孩站在灰色牆前"></button>
+      <button data-play="score-2" aria-label="播放短動畫配樂，第二支"><img src="img/score-2.jpg" width="720" height="720" loading="lazy" alt="頭上頂著橘紅色花的女孩"><span>第二支</span></button>
+      <button data-play="score-3" aria-label="播放短動畫配樂，第三支"><img src="img/score-3.jpg" width="720" height="720" loading="lazy" alt="女孩的側臉"><span>第三支</span></button>
+      <button data-play="score-4" aria-label="播放短動畫配樂，第四支"><img src="img/score-4.jpg" width="720" height="720" loading="lazy" alt="女孩站在灰色牆前"><span>第四支</span></button>
     </div>
     <div>
       <h3>短動畫配樂</h3>
       <p class="who">動畫 me241225　2025</p>
-      <p>三支約三十秒的手繪動畫，負責配樂。點選畫面播放。</p>
+      <p>三支約三十秒的手繪動畫，負責配樂。</p>
       <p class="more">看動畫<a href="https://www.instagram.com/reel/DG0X1CYS0nc/">第二支</a><a href="https://www.instagram.com/reel/DHxfntKxY0p/">第三支</a><a href="https://www.instagram.com/reel/DIqYzbmyaeo/">第四支</a></p>
     </div>
   </article>
@@ -169,11 +170,11 @@
   <i></i>
 </div>
 
-<script src="levels.js"></script>
-<script src="player.js"></script>
-<script src="light.js"></script>
-<script src="stems.js"></script>
-<script src="hero.js"></script>
-<script src="make.js"></script>
+<script src="levels.js?v=5"></script>
+<script src="player.js?v=5"></script>
+<script src="light.js?v=5"></script>
+<script src="stems.js?v=5"></script>
+<script src="hero.js?v=5"></script>
+<script src="make.js?v=5"></script>
 </body>
 </html>

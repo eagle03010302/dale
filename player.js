@@ -90,6 +90,12 @@ for (const e of ['play', 'pause', 'timeupdate', 'ended']) audio.addEventListener
   audio.addEventListener('play', () => raf ||= requestAnimationFrame(step));
 }
 
+// 手機：封面本來關著燈，捲到才亮
+if (matchMedia('(max-width: 900px) and (prefers-reduced-motion: no-preference)').matches) {
+  const io = new IntersectionObserver(es => { for (const e of es) if (e.isIntersecting) { const a = e.target.closest('article'); a.classList.replace('dark', 'wake'); io.unobserve(e.target); } }, { threshold: .3 });
+  for (const i of document.querySelectorAll('.art')) { i.closest('article').classList.add('dark'); io.observe(i); }
+}
+
 $('#copy').addEventListener('click', async e => {
   const b = e.currentTarget;
   try { await navigator.clipboard.writeText('eagleliaw0301@gmail.com'); b.textContent = '已複製'; }
